@@ -66,28 +66,38 @@ Verify whether your workstation or server is already running post-quantum-ready 
 
 ---
 
-## Repository Layout: Scripts & Four Calm Engineering Blueprints
+## Repository Layout: Scripts, Blueprints & Architecture Patterns
 
 ```text
 ML-DSA-Audit/
+├── LICENSE                                # MIT License
+├── README.md                              # Overview, Series 010 video links & quick start
 ├── scripts/
-│   ├── pqc_inventory_audit.sh           # All-in-one read-only TLS + AWS/GCP/Azure P-256 scanner
-│   └── check_tls_chain.sh               # Depth-aware OpenSSL P-256 (prime256v1) chain inspector
-└── blueprints/
-    ├── 01_bff_opaque_cookies/           # Blueprint 1: BFF + 32 B opaque session cookies (< 4,096 B)
-    │   ├── README.md
-    │   └── check_cookie_budget.sh       # Inspects live Set-Cookie sizes against RFC 6265 4,096 B cap
-    ├── 02_binary_cose_over_jose/        # Blueprint 2: Binary COSE vs text JOSE (-33% base64url tax)
-    │   ├── README.md
-    │   └── wire_budget_calc.py          # Zero-dependency FIPS 204 + RFC 9964 wire-size calculator
-    ├── 03_buffers_tls_and_legacy_silicon/ # Blueprint 3: 16–32 KB buffers, TLS ClientHello & PQC gateways
-    │   ├── README.md
-    │   ├── test_header_buffer.sh        # Probes proxy/WAF/CDN for HTTP 431 at 4 KB / 8 KB / 16 KB
-    │   └── nginx_pqc_headers.conf       # Reference nginx buffer & hybrid TLS configuration snippet
-    └── 04_dual_track_ciso_calendar/     # Blueprint 4: Dual-Track 2026–2027 CISO migration playbook
-        ├── README.md
-        ├── check_local_libraries.sh     # Audits OpenSSL 3.5+, OpenSSH 10.0+, Go 1.24+ on local host
-        └── ciso_readiness_checklist.md  # Track A (ML-KEM Now) + Track B (Mar 2027 P-384 & ML-DSA)
+│   ├── README.md                          # Discovery script guide
+│   ├── pqc_inventory_audit.sh             # All-in-one read-only TLS + AWS/GCP/Azure P-256 scanner
+│   └── check_tls_chain.sh                 # Depth-aware OpenSSL P-256 (prime256v1) chain inspector
+├── blueprints/
+│   ├── README.md                          # Index of the Four Calm Engineering Blueprints
+│   ├── 01_bff_opaque_cookies/             # Blueprint 1: BFF + 32 B opaque session cookies (< 4,096 B)
+│   │   ├── README.md
+│   │   └── check_cookie_budget.sh         # Inspects live Set-Cookie sizes against RFC 6265 4,096 B cap
+│   ├── 02_binary_cose_over_jose/          # Blueprint 2: Binary COSE vs text JOSE (-33% base64url tax)
+│   │   ├── README.md
+│   │   └── wire_budget_calc.py            # Zero-dependency FIPS 204 + RFC 9964 wire-size calculator
+│   ├── 03_buffers_tls_and_legacy_silicon/ # Blueprint 3: 16–32 KB buffers, TLS ClientHello & PQC gateways
+│   │   ├── README.md
+│   │   ├── test_header_buffer.sh          # Probes proxy/WAF/CDN for HTTP 431 at 1 KB .. 16 KB
+│   │   └── nginx_pqc_headers.conf         # Reference nginx buffer & hybrid TLS configuration snippet
+│   └── 04_dual_track_ciso_calendar/       # Blueprint 4: Dual-Track 2026–2027 CISO migration playbook
+│       ├── README.md
+│       ├── check_local_libraries.sh       # Audits OpenSSL 3.5+, OpenSSH 10.0+, Go 1.24+ on local host
+│       └── ciso_readiness_checklist.md    # Track A (ML-KEM Now) + Track B (Mar 2027 P-384 & ML-DSA)
+└── patterns/
+    ├── README.md                          # Index of post-quantum production architecture patterns
+    ├── bff_session_gateway.md             # Pattern 1: BFF opaque session gateway
+    ├── cose_binary_envelope.md            # Pattern 2: Binary COSE envelope & RFC 9964 AKP 32 B seeds
+    ├── pqc_terminating_gateway.md         # Pattern 3: PQC gateway shielding legacy silicon & HTTP buffers
+    └── crypto_agility_dual_track.md       # Pattern 4: Crypto-agile verifiers & dual-track rollout
 ```
 
 ---
