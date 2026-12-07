@@ -19,6 +19,12 @@ Companion public repository for **Aquana Press — *Ambient Thought***, **Series
 
 ---
 
+## Research Memorandum
+
+- **[Cryptography in the Age of AI (`papers/cryptography_in_the_age_of_ai.pdf`)](papers/cryptography_in_the_age_of_ai.pdf)** *(14 pp., Dec 7, 2026)* — Working research synthesis examining mathematical assumptions, computational realization, and the public evidence behind the accelerated 2026–2027 post-quantum transition (background for Episode 4 and our upcoming series ***The Mathematics We Thought We Knew: When Cryptographic Assumptions Fail***). See [`papers/README.md`](papers/README.md) for the reading map.
+
+---
+
 ## Quick Start
 
 ```bash
@@ -92,12 +98,15 @@ ML-DSA-Audit/
 │       ├── README.md
 │       ├── check_local_libraries.sh       # Audits OpenSSL 3.5+, OpenSSH 10.0+, Go 1.24+ on local host
 │       └── ciso_readiness_checklist.md    # Track A (ML-KEM Now) + Track B (Mar 2027 P-384 & ML-DSA)
-└── patterns/
-    ├── README.md                          # Index of post-quantum production architecture patterns
-    ├── bff_session_gateway.md             # Pattern 1: BFF opaque session gateway
-    ├── cose_binary_envelope.md            # Pattern 2: Binary COSE envelope & RFC 9964 AKP 32 B seeds
-    ├── pqc_terminating_gateway.md         # Pattern 3: PQC gateway shielding legacy silicon & HTTP buffers
-    └── crypto_agility_dual_track.md       # Pattern 4: Crypto-agile verifiers & dual-track rollout
+├── patterns/
+│   ├── README.md                          # Index of post-quantum production architecture patterns
+│   ├── bff_session_gateway.md             # Pattern 1: BFF opaque session gateway
+│   ├── cose_binary_envelope.md            # Pattern 2: Binary COSE envelope & RFC 9964 AKP 32 B seeds
+│   ├── pqc_terminating_gateway.md         # Pattern 3: PQC gateway shielding legacy silicon & HTTP buffers
+│   └── crypto_agility_dual_track.md       # Pattern 4: Crypto-agile verifiers & dual-track rollout
+└── papers/
+    ├── README.md                          # Reading map & series context
+    └── cryptography_in_the_age_of_ai.pdf  # Working research memorandum (14 pp., Dec 7, 2026)
 ```
 
 ---
