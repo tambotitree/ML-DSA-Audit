@@ -15,7 +15,7 @@ Companion public repository for **Aquana Press — *Ambient Thought***, **Series
 | **1/4** | **Shor's Algorithm:** The Geometry of Hidden Periodicity | [Watch on YouTube](https://youtu.be/cOqpn0ogxxI) |
 | **2/4** | **Learning With Errors (LWE):** The Geometry of `b = As + e mod q` | [Watch on YouTube](https://youtu.be/7C3ze_2NLzs) |
 | **3/4** | **NIST's Module Lattices:** Freezing `n = 256` and Stacking Rank `k` | [Watch on YouTube](https://youtu.be/ZDEPZygs9RQ) |
-| **4/4** | **The 4.5 KB Wire Catch:** ML-DSA Signatures, RFC 9964, TLS & P-256 Audits | *Link coming on publication* |
+| **4/4** | **The 4.5 KB Wire Catch:** ML-DSA Signatures, RFC 9964, TLS & P-256 Audits | [Watch on YouTube](https://youtu.be/crv6dMdc6y4) |
 
 ---
 
